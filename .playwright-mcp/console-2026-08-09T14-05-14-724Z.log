@@ -1,0 +1,2 @@
+[     710ms] [INFO] [2026-08-09T14:05:15.433Z] Information: Normalizing '_blazor' to 'https://testcms.reco-claims.ca/_blazor'. @ https://testcms.reco-claims.ca/_framework/blazor.server.js:0
+[    1807ms] [INFO] [2026-08-09T14:05:16.530Z] Information: WebSocket connected to wss://testcms.reco-claims.ca/_blazor?id=pE0VA7ERKSkJAeOHQdF00Q. @ https://testcms.reco-claims.ca/_framework/blazor.server.js:0

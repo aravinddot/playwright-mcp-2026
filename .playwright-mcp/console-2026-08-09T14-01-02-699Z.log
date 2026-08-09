@@ -1,0 +1,4 @@
+[    5343ms] [INFO] [2026-08-09T14:01:08.041Z] Information: Normalizing '_blazor' to 'https://testcms.reco-claims.ca/_blazor'. @ https://testcms.reco-claims.ca/_framework/blazor.server.js:0
+[    6239ms] [INFO] [2026-08-09T14:01:08.937Z] Information: WebSocket connected to wss://testcms.reco-claims.ca/_blazor?id=PIz0sVZFd6q8MORqQ1h0Yg. @ https://testcms.reco-claims.ca/_framework/blazor.server.js:0
+[   38217ms] [INFO] [2026-08-09T14:01:40.916Z] Information: Normalizing '_blazor' to 'https://testcms.reco-claims.ca/_blazor'. @ https://testcms.reco-claims.ca/_framework/blazor.server.js:0
+[   39463ms] [INFO] [2026-08-09T14:01:42.162Z] Information: WebSocket connected to wss://testcms.reco-claims.ca/_blazor?id=X7X9TwPSq4f81aiPGnLk1g. @ https://testcms.reco-claims.ca/_framework/blazor.server.js:0

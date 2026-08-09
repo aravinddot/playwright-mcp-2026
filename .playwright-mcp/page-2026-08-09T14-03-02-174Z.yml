@@ -1,0 +1,429 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e5]:
+    - generic [ref=f1e6]:
+      - button "menu" [ref=f1e7] [cursor=pointer]
+      - generic [ref=f1e9]: RECO CMS
+      - 'textbox "Enter Exact Claim #" [ref=f1e10]'
+    - generic [ref=f1e11]:
+      - generic [ref=f1e12]:
+        - generic:
+          - textbox
+        - generic [ref=f1e13]: Most Recent Claims
+        - generic [ref=f1e14]: arrow_drop_down
+      - list [ref=f1e16]:
+        - listitem [ref=f1e17]:
+          - generic [ref=f1e18]: keyboard_arrow_down
+  - generic [ref=f1e24]:
+    - generic [ref=f1e25]:
+      - generic [ref=f1e26]:
+        - textbox "Search" [ref=f1e27]
+        - generic [ref=f1e28]:
+          - generic:
+            - checkbox [checked]
+          - generic [ref=f1e29] [cursor=pointer]: check
+        - generic [ref=f1e31]: Auto
+      - generic [ref=f1e33]:
+        - generic:
+          - textbox "0"
+        - generic [ref=f1e34]: Status Filter
+        - generic [ref=f1e35]: arrow_drop_down
+        - text: search
+        - generic [ref=f1e37]: close
+      - generic [ref=f1e39]:
+        - generic:
+          - textbox "19"
+        - generic [ref=f1e40]: Errors And Omissions
+        - generic [ref=f1e41]: arrow_drop_down
+        - generic [ref=f1e43]: close
+      - button "add_circle_outline New Claim" [ref=f1e45] [cursor=pointer]:
+        - generic [ref=f1e46]:
+          - generic [ref=f1e47]: add_circle_outline
+          - generic [ref=f1e48]: New Claim
+      - button "add_circle_outline New CD/CP Claim" [ref=f1e50] [cursor=pointer]:
+        - generic [ref=f1e51]:
+          - generic [ref=f1e52]: add_circle_outline
+          - generic [ref=f1e53]: New CD/CP Claim
+    - generic [ref=f1e54]:
+      - generic [ref=f1e55]:
+        - generic [ref=f1e56]:
+          - generic:
+            - checkbox
+          - generic [ref=f1e57] [cursor=pointer]
+        - generic [ref=f1e58]: Coverage Issue
+      - generic [ref=f1e60]:
+        - generic:
+          - textbox
+        - generic [ref=f1e61]: Claim Or Incident
+        - generic [ref=f1e62]: arrow_drop_down
+      - generic [ref=f1e65]:
+        - generic:
+          - textbox "25"
+        - generic [ref=f1e66]: "25"
+        - generic [ref=f1e67]: arrow_drop_down
+    - generic [ref=f1e69]:
+      - table [ref=f1e71]:
+        - rowgroup [ref=f1e82]:
+          - row [ref=f1e83]:
+            - 'columnheader "more_vert Claim # sort filter_alt" [ref=f1e84] [cursor=pointer]':
+              - generic [ref=f1e85]:
+                - generic [ref=f1e86]: more_vert
+                - 'generic "Claim #" [ref=f1e87]': sort
+                - generic [ref=f1e91]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Address sort filter_alt" [ref=f1e92] [cursor=pointer]:
+              - generic [ref=f1e93]:
+                - generic [ref=f1e94]: more_vert
+                - generic "Address" [ref=f1e95]: sort
+                - generic [ref=f1e99]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Insureds sort filter_alt" [ref=f1e100] [cursor=pointer]:
+              - generic [ref=f1e101]:
+                - generic [ref=f1e102]: more_vert
+                - generic "Insureds" [ref=f1e103]: sort
+                - generic [ref=f1e107]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Claimants sort filter_alt" [ref=f1e108] [cursor=pointer]:
+              - generic [ref=f1e109]:
+                - generic [ref=f1e110]: more_vert
+                - generic "Claimants" [ref=f1e111]: sort
+                - generic [ref=f1e115]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Brokerage 1 sort filter_alt" [ref=f1e116] [cursor=pointer]:
+              - generic [ref=f1e117]:
+                - generic [ref=f1e118]: more_vert
+                - generic "Brokerage 1" [ref=f1e119]: sort
+                - generic [ref=f1e123]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert File Handler sort filter_alt" [ref=f1e124] [cursor=pointer]:
+              - generic [ref=f1e125]:
+                - generic [ref=f1e126]: more_vert
+                - generic "File Handler" [ref=f1e127]: sort
+                - generic [ref=f1e131]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Defence Counsel sort filter_alt" [ref=f1e132] [cursor=pointer]:
+              - generic [ref=f1e133]:
+                - generic [ref=f1e134]: more_vert
+                - generic "Defence Counsel" [ref=f1e135]: sort
+                - generic [ref=f1e139]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Status sort filter_alt" [ref=f1e140] [cursor=pointer]:
+              - generic [ref=f1e141]:
+                - generic [ref=f1e142]: more_vert
+                - generic "Status" [ref=f1e143]: sort
+                - generic [ref=f1e147]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+            - columnheader "more_vert Broker of Record sort filter_alt" [ref=f1e148] [cursor=pointer]:
+              - generic [ref=f1e149]:
+                - generic [ref=f1e150]: more_vert
+                - generic "Broker of Record" [ref=f1e151]: sort
+                - generic [ref=f1e155]: filter_alt
+                - text: arrow_drop_down arrow_drop_down arrow_drop_down
+        - rowgroup [ref=f1e156]:
+          - row [ref=f1e157]:
+            - cell "I26-00003" [ref=f1e158]
+            - cell [ref=f1e160]
+            - cell [ref=f1e161]
+            - cell [ref=f1e162]
+            - cell [ref=f1e163]
+            - cell [ref=f1e164]
+            - cell [ref=f1e165]
+            - cell "Open" [ref=f1e166]
+            - cell [ref=f1e168]
+          - row [ref=f1e169]:
+            - cell "I26-00001" [ref=f1e170]
+            - cell "77, cross street" [ref=f1e172]
+            - cell [ref=f1e174]
+            - cell [ref=f1e175]
+            - cell [ref=f1e176]
+            - cell [ref=f1e177]
+            - cell [ref=f1e178]
+            - cell "Open" [ref=f1e179]
+            - cell [ref=f1e181]
+          - row [ref=f1e182]:
+            - cell "I25-03878" [ref=f1e183]
+            - cell [ref=f1e185]
+            - cell [ref=f1e186]
+            - cell [ref=f1e187]
+            - cell [ref=f1e188]
+            - cell [ref=f1e189]
+            - cell [ref=f1e190]
+            - cell "Open" [ref=f1e191]
+            - cell [ref=f1e193]
+          - row [ref=f1e194]:
+            - cell "I25-03877" [ref=f1e195]
+            - cell [ref=f1e197]
+            - cell [ref=f1e198]
+            - cell "Test Claimant 1786283911608" [ref=f1e199]
+            - cell [ref=f1e201]
+            - cell [ref=f1e202]
+            - cell [ref=f1e203]
+            - cell "Open" [ref=f1e204]
+            - cell [ref=f1e206]
+          - row [ref=f1e207]:
+            - cell "I25-03876" [ref=f1e208]
+            - cell [ref=f1e210]
+            - cell [ref=f1e211]
+            - cell "Test Claimant 1786283897862" [ref=f1e212]
+            - cell [ref=f1e214]
+            - cell [ref=f1e215]
+            - cell [ref=f1e216]
+            - cell "Open" [ref=f1e217]
+            - cell [ref=f1e219]
+          - row [ref=f1e220]:
+            - cell "I25-03875" [ref=f1e221]
+            - cell [ref=f1e223]
+            - cell [ref=f1e224]
+            - cell [ref=f1e225]
+            - cell [ref=f1e226]
+            - cell [ref=f1e227]
+            - cell [ref=f1e228]
+            - cell "Open" [ref=f1e229]
+            - cell [ref=f1e231]
+          - row [ref=f1e232]:
+            - cell "I25-03874" [ref=f1e233]
+            - cell [ref=f1e235]
+            - cell "Test Insured 1786283863285" [ref=f1e236]
+            - cell [ref=f1e238]
+            - cell [ref=f1e239]
+            - cell [ref=f1e240]
+            - cell [ref=f1e241]
+            - cell "Open" [ref=f1e242]
+            - cell [ref=f1e244]
+          - row [ref=f1e245]:
+            - cell "I25-03873" [ref=f1e246]
+            - cell [ref=f1e248]
+            - cell "Test Insured 1786283842519" [ref=f1e249]
+            - cell [ref=f1e251]
+            - cell [ref=f1e252]
+            - cell [ref=f1e253]
+            - cell [ref=f1e254]
+            - cell "Open" [ref=f1e255]
+            - cell [ref=f1e257]
+          - row [ref=f1e258]:
+            - cell "I25-03872" [ref=f1e259]
+            - cell [ref=f1e261]
+            - cell [ref=f1e262]
+            - cell [ref=f1e263]
+            - cell [ref=f1e264]
+            - cell [ref=f1e265]
+            - cell [ref=f1e266]
+            - cell "Open" [ref=f1e267]
+            - cell [ref=f1e269]
+          - row [ref=f1e270]:
+            - cell "I25-03871" [ref=f1e271]
+            - cell "123 Main St" [ref=f1e273]
+            - cell [ref=f1e275]
+            - cell [ref=f1e276]
+            - cell [ref=f1e277]
+            - cell [ref=f1e278]
+            - cell [ref=f1e279]
+            - cell "Open" [ref=f1e280]
+            - cell [ref=f1e282]
+          - row [ref=f1e283]:
+            - cell "I25-03870" [ref=f1e284]
+            - cell "123 Main St" [ref=f1e286]
+            - cell [ref=f1e288]
+            - cell [ref=f1e289]
+            - cell [ref=f1e290]
+            - cell [ref=f1e291]
+            - cell [ref=f1e292]
+            - cell "Open" [ref=f1e293]
+            - cell [ref=f1e295]
+          - row [ref=f1e296]:
+            - cell "I25-03869" [ref=f1e297]
+            - cell [ref=f1e299]
+            - cell [ref=f1e300]
+            - cell [ref=f1e301]
+            - cell [ref=f1e302]
+            - cell [ref=f1e303]
+            - cell [ref=f1e304]
+            - cell "Open" [ref=f1e305]
+            - cell [ref=f1e307]
+          - row [ref=f1e308]:
+            - cell "I25-03868" [ref=f1e309]
+            - cell [ref=f1e311]
+            - cell [ref=f1e312]
+            - cell [ref=f1e313]
+            - cell [ref=f1e314]
+            - cell [ref=f1e315]
+            - cell [ref=f1e316]
+            - cell "Open" [ref=f1e317]
+            - cell [ref=f1e319]
+          - row [ref=f1e320]:
+            - cell "I25-03867" [ref=f1e321]
+            - cell [ref=f1e323]
+            - cell [ref=f1e324]
+            - cell [ref=f1e325]
+            - cell [ref=f1e326]
+            - cell [ref=f1e327]
+            - cell [ref=f1e328]
+            - cell "Open" [ref=f1e329]
+            - cell [ref=f1e331]
+          - row [ref=f1e332]:
+            - cell "I25-03866" [ref=f1e333]
+            - cell [ref=f1e335]
+            - cell [ref=f1e336]
+            - cell [ref=f1e337]
+            - cell [ref=f1e338]
+            - cell [ref=f1e339]
+            - cell [ref=f1e340]
+            - cell "Open" [ref=f1e341]
+            - cell [ref=f1e343]
+          - row [ref=f1e344]:
+            - cell "I25-03865" [ref=f1e345]
+            - cell [ref=f1e347]
+            - cell "Test Insured 1786281328888" [ref=f1e348]
+            - cell [ref=f1e350]
+            - cell [ref=f1e351]
+            - cell [ref=f1e352]
+            - cell [ref=f1e353]
+            - cell "Open" [ref=f1e354]
+            - cell [ref=f1e356]
+          - row [ref=f1e357]:
+            - cell "I25-03864" [ref=f1e358]
+            - cell [ref=f1e360]
+            - cell [ref=f1e361]
+            - cell [ref=f1e362]
+            - cell [ref=f1e363]
+            - cell [ref=f1e364]
+            - cell [ref=f1e365]
+            - cell "Open" [ref=f1e366]
+            - cell [ref=f1e368]
+          - row [ref=f1e369]:
+            - cell "I25-03863" [ref=f1e370]
+            - cell [ref=f1e372]
+            - cell [ref=f1e373]
+            - cell [ref=f1e374]
+            - cell [ref=f1e375]
+            - cell [ref=f1e376]
+            - cell [ref=f1e377]
+            - cell "Open" [ref=f1e378]
+            - cell [ref=f1e380]
+          - row [ref=f1e381]:
+            - cell "I25-03862" [ref=f1e382]
+            - cell [ref=f1e384]
+            - cell [ref=f1e385]
+            - cell "Test Claimant 1786281154597, Test Claimant 1786281156760" [ref=f1e386]
+            - cell [ref=f1e388]
+            - cell [ref=f1e389]
+            - cell [ref=f1e390]
+            - cell "Open" [ref=f1e391]
+            - cell [ref=f1e393]
+          - row [ref=f1e394]:
+            - cell "I25-03861" [ref=f1e395]
+            - cell [ref=f1e397]
+            - cell [ref=f1e398]
+            - cell [ref=f1e399]
+            - cell [ref=f1e400]
+            - cell [ref=f1e401]
+            - cell [ref=f1e402]
+            - cell "Open" [ref=f1e403]
+            - cell [ref=f1e405]
+          - row [ref=f1e406]:
+            - cell "I25-03860" [ref=f1e407]
+            - cell [ref=f1e409]
+            - cell "Test Insured 1786281128631" [ref=f1e410]
+            - cell [ref=f1e412]
+            - cell [ref=f1e413]
+            - cell [ref=f1e414]
+            - cell [ref=f1e415]
+            - cell "Open" [ref=f1e416]
+            - cell [ref=f1e418]
+          - row [ref=f1e419]:
+            - cell "I25-03859" [ref=f1e420]
+            - cell [ref=f1e422]
+            - cell "Test Insured 1786281117372" [ref=f1e423]
+            - cell [ref=f1e425]
+            - cell [ref=f1e426]
+            - cell [ref=f1e427]
+            - cell [ref=f1e428]
+            - cell "Open" [ref=f1e429]
+            - cell [ref=f1e431]
+          - row [ref=f1e432]:
+            - cell "I25-03858" [ref=f1e433]
+            - cell "123 Main St" [ref=f1e435]
+            - cell [ref=f1e437]
+            - cell [ref=f1e438]
+            - cell [ref=f1e439]
+            - cell [ref=f1e440]
+            - cell [ref=f1e441]
+            - cell "Open" [ref=f1e442]
+            - cell [ref=f1e444]
+          - row [ref=f1e445]:
+            - cell "I25-03857" [ref=f1e446]
+            - cell "123 Main St" [ref=f1e448]
+            - cell [ref=f1e450]
+            - cell [ref=f1e451]
+            - cell [ref=f1e452]
+            - cell [ref=f1e453]
+            - cell [ref=f1e454]
+            - cell "Open" [ref=f1e455]
+            - cell [ref=f1e457]
+          - row [ref=f1e458]:
+            - cell "I25-03856" [ref=f1e459]
+            - cell [ref=f1e461]
+            - cell [ref=f1e462]
+            - cell [ref=f1e463]
+            - cell [ref=f1e464]
+            - cell [ref=f1e465]
+            - cell [ref=f1e466]
+            - cell "Open" [ref=f1e467]
+            - cell [ref=f1e469]
+      - generic [ref=f1e473]:
+        - link "first_page" [ref=f1e474]:
+          - /url: javascript:void(0)
+        - link "navigate_before" [ref=f1e476]:
+          - /url: javascript:void(0)
+        - generic [ref=f1e478]:
+          - link "1" [ref=f1e479] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "2" [ref=f1e480] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "3" [ref=f1e481] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "4" [ref=f1e482] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "5" [ref=f1e483] [cursor=pointer]:
+            - /url: javascript:void(0)
+        - link "navigate_next" [ref=f1e484] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "last_page" [ref=f1e486] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - generic [ref=f1e488]:
+          - generic:
+            - textbox "25"
+          - generic [ref=f1e489]: "25"
+          - generic [ref=f1e490]: arrow_drop_down
+        - generic [ref=f1e492]: items per page
+  - list [ref=f1e494]:
+    - listitem [ref=f1e495]:
+      - link "Claims" [ref=f1e497] [cursor=pointer]:
+        - /url: /
+    - listitem [ref=f1e499]:
+      - link "Upload Invoice" [ref=f1e501] [cursor=pointer]:
+        - /url: upload-invoice
+    - listitem [ref=f1e503]:
+      - link "Service Provider" [ref=f1e505] [cursor=pointer]:
+        - /url: /service-providers
+    - listitem [ref=f1e507]:
+      - link "Brokerage" [ref=f1e509] [cursor=pointer]:
+        - /url: brokerage
+    - listitem [ref=f1e511]:
+      - generic [ref=f1e513] [cursor=pointer]:
+        - generic [ref=f1e514]: Reports
+        - generic [ref=f1e515]: keyboard_arrow_down
+    - listitem [ref=f1e516]:
+      - link "Claimant Solicitor" [ref=f1e518] [cursor=pointer]:
+        - /url: claimant-solicitor
+    - listitem [ref=f1e520]:
+      - generic [ref=f1e522] [cursor=pointer]:
+        - generic [ref=f1e523]: My Profile
+        - generic [ref=f1e524]: keyboard_arrow_down
+    - listitem [ref=f1e525]:
+      - generic [ref=f1e527] [cursor=pointer]:
+        - generic [ref=f1e528]: Administrator
+        - generic [ref=f1e529]: keyboard_arrow_down
+    - listitem [ref=f1e530]:
+      - link "Registrants" [ref=f1e532] [cursor=pointer]:
+        - /url: registrants/false
+  - generic [ref=f1e534]: Reco CMS , Copyright Ⓒ 2025

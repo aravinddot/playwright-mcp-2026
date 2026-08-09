@@ -1,0 +1,182 @@
+- generic [ref=f4e3]:
+  - generic [ref=f4e5]:
+    - generic [ref=f4e6]:
+      - button "menu" [ref=f4e7] [cursor=pointer]
+      - generic [ref=f4e9]: RECO CMS
+      - 'textbox "Enter Exact Claim #" [ref=f4e10]'
+    - generic [ref=f4e11]:
+      - generic [ref=f4e12]:
+        - generic:
+          - textbox
+        - generic [ref=f4e13]: Most Recent Claims
+        - generic [ref=f4e14]: arrow_drop_down
+      - list [ref=f4e16]:
+        - listitem [ref=f4e17]:
+          - generic [ref=f4e18]: keyboard_arrow_down
+  - generic [ref=f4e24]:
+    - generic [ref=f4e25]:
+      - generic [ref=f4e26]:
+        - textbox "Search" [ref=f4e27]
+        - generic [ref=f4e28]:
+          - generic:
+            - checkbox
+          - generic [ref=f4e29] [cursor=pointer]
+        - generic [ref=f4e30]: Auto
+      - generic [ref=f4e32]:
+        - generic:
+          - textbox "0"
+        - generic [ref=f4e33]: Status Filter
+        - generic [ref=f4e34]: arrow_drop_down
+        - text: search
+        - generic [ref=f4e36]: close
+      - generic [ref=f4e38]:
+        - generic:
+          - textbox "0"
+        - generic [ref=f4e39]: Select Program
+        - generic [ref=f4e40]: arrow_drop_down
+        - generic [ref=f4e42]: close
+    - generic [ref=f4e45]:
+      - generic [ref=f4e46]:
+        - generic [ref=f4e47]:
+          - generic:
+            - checkbox
+          - generic [ref=f4e48] [cursor=pointer]
+        - generic [ref=f4e49]: Coverage Issue
+      - generic [ref=f4e51]:
+        - generic:
+          - textbox
+        - generic [ref=f4e52]: Claim Or Incident
+        - generic [ref=f4e53]: arrow_drop_down
+      - generic [ref=f4e56]:
+        - generic:
+          - textbox "0"
+        - generic [ref=f4e57]: "0"
+        - generic [ref=f4e58]: arrow_drop_down
+    - generic [ref=f4e60]:
+      - generic [ref=f4e61]:
+        - table [ref=f4e62]:
+          - rowgroup [ref=f4e76]:
+            - row [ref=f4e77]:
+              - columnheader "more_vert Program sort filter_alt" [ref=f4e78] [cursor=pointer]:
+                - generic [ref=f4e79]:
+                  - generic [ref=f4e80]: more_vert
+                  - generic "Program" [ref=f4e81]: sort
+                  - generic [ref=f4e85]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - 'columnheader "more_vert Claim # sort filter_alt" [ref=f4e86] [cursor=pointer]':
+                - generic [ref=f4e87]:
+                  - generic [ref=f4e88]: more_vert
+                  - 'generic "Claim #" [ref=f4e89]': sort
+                  - generic [ref=f4e93]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Address sort filter_alt" [ref=f4e94] [cursor=pointer]:
+                - generic [ref=f4e95]:
+                  - generic [ref=f4e96]: more_vert
+                  - generic "Address" [ref=f4e97]: sort
+                  - generic [ref=f4e101]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Insureds sort filter_alt" [ref=f4e102] [cursor=pointer]:
+                - generic [ref=f4e103]:
+                  - generic [ref=f4e104]: more_vert
+                  - generic "Insureds" [ref=f4e105]: sort
+                  - generic [ref=f4e109]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Claimants sort filter_alt" [ref=f4e110] [cursor=pointer]:
+                - generic [ref=f4e111]:
+                  - generic [ref=f4e112]: more_vert
+                  - generic "Claimants" [ref=f4e113]: sort
+                  - generic [ref=f4e117]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Brokerage 1 sort filter_alt" [ref=f4e118] [cursor=pointer]:
+                - generic [ref=f4e119]:
+                  - generic [ref=f4e120]: more_vert
+                  - generic "Brokerage 1" [ref=f4e121]: sort
+                  - generic [ref=f4e125]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert File Handler sort filter_alt" [ref=f4e126] [cursor=pointer]:
+                - generic [ref=f4e127]:
+                  - generic [ref=f4e128]: more_vert
+                  - generic "File Handler" [ref=f4e129]: sort
+                  - generic [ref=f4e133]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Defence Counsel sort filter_alt" [ref=f4e134] [cursor=pointer]:
+                - generic [ref=f4e135]:
+                  - generic [ref=f4e136]: more_vert
+                  - generic "Defence Counsel" [ref=f4e137]: sort
+                  - generic [ref=f4e141]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Status sort filter_alt" [ref=f4e142] [cursor=pointer]:
+                - generic [ref=f4e143]:
+                  - generic [ref=f4e144]: more_vert
+                  - generic "Status" [ref=f4e145]: sort
+                  - generic [ref=f4e149]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Broker of Record sort filter_alt" [ref=f4e150] [cursor=pointer]:
+                - generic [ref=f4e151]:
+                  - generic [ref=f4e152]: more_vert
+                  - generic "Broker of Record" [ref=f4e153]: sort
+                  - generic [ref=f4e157]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Occurence sort filter_alt" [ref=f4e158] [cursor=pointer]:
+                - generic [ref=f4e159]:
+                  - generic [ref=f4e160]: more_vert
+                  - generic "Occurence" [ref=f4e161]: sort
+                  - generic [ref=f4e165]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader "more_vert Builder sort filter_alt" [ref=f4e166] [cursor=pointer]:
+                - generic [ref=f4e167]:
+                  - generic [ref=f4e168]: more_vert
+                  - generic "Builder" [ref=f4e169]: sort
+                  - generic [ref=f4e173]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+          - rowgroup
+        - generic [ref=f4e175]: refresh
+      - generic [ref=f4e177]:
+        - link "first_page" [ref=f4e178]:
+          - /url: javascript:void(0)
+        - link "navigate_before" [ref=f4e180]:
+          - /url: javascript:void(0)
+        - link "1" [ref=f4e183] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "navigate_next" [ref=f4e184]:
+          - /url: javascript:void(0)
+        - link "last_page" [ref=f4e186]:
+          - /url: javascript:void(0)
+        - generic [ref=f4e188]:
+          - generic:
+            - textbox "0"
+          - generic [ref=f4e189]: "0"
+          - generic [ref=f4e190]: arrow_drop_down
+        - generic [ref=f4e192]: items per page
+  - list [ref=f4e194]:
+    - listitem [ref=f4e195]:
+      - link "Claims" [ref=f4e197] [cursor=pointer]:
+        - /url: /
+    - listitem [ref=f4e199]:
+      - link "Upload Invoice" [ref=f4e201] [cursor=pointer]:
+        - /url: upload-invoice
+    - listitem [ref=f4e203]:
+      - link "Service Provider" [ref=f4e205] [cursor=pointer]:
+        - /url: /service-providers
+    - listitem [ref=f4e207]:
+      - link "Brokerage" [ref=f4e209] [cursor=pointer]:
+        - /url: brokerage
+    - listitem [ref=f4e211]:
+      - generic [ref=f4e213] [cursor=pointer]:
+        - generic [ref=f4e214]: Reports
+        - generic [ref=f4e215]: keyboard_arrow_down
+    - listitem [ref=f4e216]:
+      - link "Claimant Solicitor" [ref=f4e218] [cursor=pointer]:
+        - /url: claimant-solicitor
+    - listitem [ref=f4e220]:
+      - generic [ref=f4e222] [cursor=pointer]:
+        - generic [ref=f4e223]: My Profile
+        - generic [ref=f4e224]: keyboard_arrow_down
+    - listitem [ref=f4e225]:
+      - generic [ref=f4e227] [cursor=pointer]:
+        - generic [ref=f4e228]: Administrator
+        - generic [ref=f4e229]: keyboard_arrow_down
+    - listitem [ref=f4e230]:
+      - link "Registrants" [ref=f4e232] [cursor=pointer]:
+        - /url: registrants/false
+  - generic [ref=f4e234]: Reco CMS , Copyright Ⓒ 2025

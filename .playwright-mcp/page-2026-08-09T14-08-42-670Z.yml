@@ -1,0 +1,162 @@
+- generic [ref=f7e3]:
+  - generic [ref=f7e5]:
+    - generic [ref=f7e6]:
+      - button "menu" [ref=f7e7] [cursor=pointer]
+      - generic [ref=f7e9]: RECO CMS
+      - 'textbox "Enter Exact Claim #" [ref=f7e10]'
+    - generic [ref=f7e11]:
+      - generic [ref=f7e12]:
+        - generic:
+          - textbox
+        - generic [ref=f7e13]: Most Recent Claims
+        - generic [ref=f7e14]: arrow_drop_down
+      - list [ref=f7e16]:
+        - listitem [ref=f7e17]:
+          - generic [ref=f7e18]: keyboard_arrow_down
+  - generic [ref=f7e24]:
+    - heading "Roles" [level=1] [ref=f7e25]
+    - generic [ref=f7e27]:
+      - button "add_circle_outline Add" [ref=f7e28] [cursor=pointer]:
+        - generic [ref=f7e29]:
+          - generic [ref=f7e30]: add_circle_outline
+          - generic [ref=f7e31]: Add
+      - generic [ref=f7e32]:
+        - table [ref=f7e34]:
+          - rowgroup [ref=f7e38]:
+            - row [ref=f7e39]:
+              - columnheader "Name sort filter_alt" [ref=f7e40] [cursor=pointer]:
+                - generic [ref=f7e41]:
+                  - generic "Name" [ref=f7e42]: sort
+                  - generic [ref=f7e45]: filter_alt
+                  - text: arrow_drop_down arrow_drop_down arrow_drop_down
+              - columnheader [ref=f7e46]
+          - rowgroup [ref=f7e48]:
+            - row [ref=f7e49]:
+              - cell "Test_77211203" [ref=f7e50]
+              - cell [ref=f7e52]:
+                - button "close" [ref=f7e54] [cursor=pointer]
+            - row [ref=f7e57]:
+              - cell "Test_29368913" [ref=f7e58]
+              - cell [ref=f7e60]:
+                - button "close" [ref=f7e62] [cursor=pointer]
+            - row [ref=f7e65]:
+              - cell "Test_65940763" [ref=f7e66]
+              - cell [ref=f7e68]:
+                - button "close" [ref=f7e70] [cursor=pointer]
+            - row [ref=f7e73]:
+              - cell "Test_532610" [ref=f7e74]
+              - cell [ref=f7e76]:
+                - button "close" [ref=f7e78] [cursor=pointer]
+            - row [ref=f7e81]:
+              - cell "Test_47607484" [ref=f7e82]
+              - cell [ref=f7e84]:
+                - button "close" [ref=f7e86] [cursor=pointer]
+            - row [ref=f7e89]:
+              - cell "Test_71201686" [ref=f7e90]
+              - cell [ref=f7e92]:
+                - button "close" [ref=f7e94] [cursor=pointer]
+            - row [ref=f7e97]:
+              - cell "Test_22148255" [ref=f7e98]
+              - cell [ref=f7e100]:
+                - button "close" [ref=f7e102] [cursor=pointer]
+            - row [ref=f7e105]:
+              - cell "Test_89192670" [ref=f7e106]
+              - cell [ref=f7e108]:
+                - button "close" [ref=f7e110] [cursor=pointer]
+            - row [ref=f7e113]:
+              - cell "Test_45483328" [ref=f7e114]
+              - cell [ref=f7e116]:
+                - button "close" [ref=f7e118] [cursor=pointer]
+            - row [ref=f7e121]:
+              - cell "Test_11223205" [ref=f7e122]
+              - cell [ref=f7e124]:
+                - button "close" [ref=f7e126] [cursor=pointer]
+        - generic [ref=f7e129]:
+          - link "first_page" [ref=f7e130]:
+            - /url: javascript:void(0)
+          - link "navigate_before" [ref=f7e132]:
+            - /url: javascript:void(0)
+          - generic [ref=f7e134]:
+            - link "1" [ref=f7e135] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - link "2" [ref=f7e136] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - link "3" [ref=f7e137] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - link "4" [ref=f7e138] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - link "5" [ref=f7e139] [cursor=pointer]:
+              - /url: javascript:void(0)
+          - link "navigate_next" [ref=f7e140] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "last_page" [ref=f7e142] [cursor=pointer]:
+            - /url: javascript:void(0)
+  - list [ref=f7e145]:
+    - listitem [ref=f7e146]:
+      - link "Claims" [ref=f7e148] [cursor=pointer]:
+        - /url: /
+    - listitem [ref=f7e150]:
+      - link "Upload Invoice" [ref=f7e152] [cursor=pointer]:
+        - /url: upload-invoice
+    - listitem [ref=f7e154]:
+      - link "Service Provider" [ref=f7e156] [cursor=pointer]:
+        - /url: /service-providers
+    - listitem [ref=f7e158]:
+      - link "Brokerage" [ref=f7e160] [cursor=pointer]:
+        - /url: brokerage
+    - listitem [ref=f7e162]:
+      - generic [ref=f7e164] [cursor=pointer]:
+        - generic [ref=f7e165]: Reports
+        - generic [ref=f7e166]: keyboard_arrow_down
+    - listitem [ref=f7e167]:
+      - link "Claimant Solicitor" [ref=f7e169] [cursor=pointer]:
+        - /url: claimant-solicitor
+    - listitem [ref=f7e171]:
+      - generic [ref=f7e173] [cursor=pointer]:
+        - generic [ref=f7e174]: My Profile
+        - generic [ref=f7e175]: keyboard_arrow_down
+    - listitem [ref=f7e176]:
+      - generic [ref=f7e178] [cursor=pointer]:
+        - generic [ref=f7e179]: Administrator
+        - generic [ref=f7e180]: keyboard_arrow_down
+      - list [ref=f7e181]:
+        - listitem [ref=f7e182]:
+          - link "Application Logs" [ref=f7e184] [cursor=pointer]:
+            - /url: application-logs
+        - listitem [ref=f7e186]:
+          - link "Audit Trail" [ref=f7e188] [cursor=pointer]:
+            - /url: audit-trail
+        - listitem [ref=f7e190]:
+          - link "Authorization Policies" [ref=f7e192] [cursor=pointer]:
+            - /url: authorization-policies
+        - listitem [ref=f7e194]:
+          - link "Auto Reserves" [ref=f7e196] [cursor=pointer]:
+            - /url: auto-reservings
+        - listitem [ref=f7e198]:
+          - link "Diary Templates" [ref=f7e200] [cursor=pointer]:
+            - /url: diary-templates
+        - listitem [ref=f7e202]:
+          - link "General Settings" [ref=f7e204] [cursor=pointer]:
+            - /url: general-setting
+        - listitem [ref=f7e206]:
+          - link "Parameters" [ref=f7e208] [cursor=pointer]:
+            - /url: param-type
+        - listitem [ref=f7e210]:
+          - link "Report Issues" [ref=f7e212] [cursor=pointer]:
+            - /url: issue-reporting
+        - listitem [ref=f7e214]:
+          - link "Roles" [ref=f7e216] [cursor=pointer]:
+            - /url: application-roles
+        - listitem [ref=f7e218]:
+          - link "System Notices" [ref=f7e220] [cursor=pointer]:
+            - /url: system-notices
+        - listitem [ref=f7e222]:
+          - link "Transaction Approval Limits" [ref=f7e224] [cursor=pointer]:
+            - /url: transaction-approval-limits
+        - listitem [ref=f7e226]:
+          - link "Users" [ref=f7e228] [cursor=pointer]:
+            - /url: application-users
+    - listitem [ref=f7e230]:
+      - link "Registrants" [ref=f7e232] [cursor=pointer]:
+        - /url: registrants/false
+  - generic [ref=f7e234]: Reco CMS , Copyright Ⓒ 2025
